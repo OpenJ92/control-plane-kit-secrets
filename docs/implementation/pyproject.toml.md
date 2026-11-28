@@ -1,7 +1,7 @@
 Source: [pyproject.toml](../../pyproject.toml).
 Maintain this document alongside its source file. When the source or relevant imported contracts change, verify and update this companion in the same change.
 
-This package metadata selects setuptools discovery under src, Python >=3.11, and includes the py.typed marker. Runtime dependencies for Secrets #92 explicitly select accepted Core 68f187710abe8fa89701f403ac76e904b3fec35d from its commit archive/core subdirectory and accepted SDK[fastapi] b988030bd5931a7f6a3aef6d1a66a43ba817f7e8 from its commit archive, and cryptography50.0.0. The selected SDK extra requires FastAPI0.141.1, Starlette1.6.0 and PyJWT2.13.0 with the same crypto version. This is an exact compatibility profile for those packages, not a complete transitive lockfile.
+This package metadata selects setuptools discovery under src, Python >=3.11, and includes the py.typed marker. Runtime dependencies for the retained-image release explicitly select accepted Core b0dc5e299f35f41906ca844e162f5792deaba8b8 from its commit archive/core subdirectory and accepted SDK[fastapi] 56b26d7ffdf41b4bcd05a8422ce661d2dd24d52d from its commit archive, and cryptography50.0.0. The selected SDK extra requires FastAPI0.141.1, Starlette1.6.0 and PyJWT2.13.0 with the same crypto version. This is an exact compatibility profile for those packages, not a complete transitive lockfile.
 
 Historical Secrets #77 adopts accepted Core `fec0816281aeb83ede98616adcc4f96dfe5777a8`
 and actual SDK #73 merge `cd4722fbfb942e7c2467a39b3cd0e32ded4a90ac`.
