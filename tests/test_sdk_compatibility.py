@@ -24,11 +24,11 @@ from control_plane_kit_secrets.provider_policy import ProviderPolicyStore
 REPO_ROOT = Path(__file__).parents[1]
 CORE_URL = (
     "https://github.com/OpenJ92/control-plane-kit/archive/"
-    "c34eb3d2299bdc68fc961fa965aea8e633866e53.zip"
+    "4d8d38fde3394bdb42db9cbc4100a676c12f7c02.zip"
 )
 SDK_URL = (
     "https://github.com/OpenJ92/control-plane-kit-server-sdk/archive/"
-    "3719cb678a8c2c5c0b3a4f22ab6eab7dbffb734a.zip"
+    "11565825a948582c5bac6d1af4d739c93ba8fdb3.zip"
 )
 
 

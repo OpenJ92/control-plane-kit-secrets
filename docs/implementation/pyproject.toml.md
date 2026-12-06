@@ -1,7 +1,7 @@
 Source: [pyproject.toml](../../pyproject.toml).
 Maintain this document alongside its source file. When the source or relevant imported contracts change, verify and update this companion in the same change.
 
-The provider requires Python 3.11 or newer and packages its `py.typed` marker. For Run Graph B it selects Core `c34eb3d2299bdc68fc961fa965aea8e633866e53` from the archive’s `control-plane-kit-core` subdirectory and SDK `[fastapi]` at `3719cb678a8c2c5c0b3a4f22ab6eab7dbffb734a`. Both resolve the same Core URL. The SDK extra uses FastAPI 0.141.1, Starlette 1.6.0 and PyJWT 2.13.0 with cryptography 50.0.0.
+The provider requires Python 3.11 or newer and packages its `py.typed` marker. For same-image configuration replacement it selects Core `4d8d38fde3394bdb42db9cbc4100a676c12f7c02` from the archive’s `control-plane-kit-core` subdirectory and SDK `[fastapi]` at `11565825a948582c5bac6d1af4d739c93ba8fdb3`. Both resolve the same Core URL. The SDK extra uses FastAPI 0.141.1, Starlette 1.6.0 and PyJWT 2.13.0 with cryptography 50.0.0.
 
 Historical Secrets #77 adopts accepted Core `fec0816281aeb83ede98616adcc4f96dfe5777a8`
 and actual SDK #73 merge `cd4722fbfb942e7c2467a39b3cd0e32ded4a90ac`.

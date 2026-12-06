@@ -162,4 +162,4 @@ compatibility; Servers #354 owns downstream adoption and #342 owns process proof
 
 Secrets #87 updates only current exact declaration/installed-provenance expectations to Core976901c and SDKd61b374c. Existing rejection, framework/crypto and actual factory assertions remain. Historical adoption accounts above remain historical; no new preflight/runner or product pin is introduced.
 
-For Secrets #96, the two archive expectations select the common Core and SDK used by Servers #459. The installed provenance check verifies those exact URLs after dependency resolution. The real receiver composition check exercises signed reads and denials against that installation.
+Secrets #98 selects the common Core and SDK needed by the same-image configuration replacement release under CPK #2158. The installed provenance check verifies those exact URLs after dependency resolution. The real receiver composition check exercises signed reads and denials against that installation.
