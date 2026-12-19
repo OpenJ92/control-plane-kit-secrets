@@ -1,7 +1,7 @@
 Source: [pyproject.toml](../../pyproject.toml).
 Maintain this document alongside its source file. When the source or relevant imported contracts change, verify and update this companion in the same change.
 
-The provider requires Python 3.11 or newer and packages its `py.typed` marker. For explicit management edges it selects Core `c29ae0eb5fd49a3236c76bdd3d7bb4503ec402b4` from the archive’s `control-plane-kit-core` subdirectory and SDK `[fastapi]` at `0f353a2b346251d618e3226aa849a7bdd712e14d`. Both resolve the same Core URL. The SDK extra uses FastAPI 0.141.1, Starlette 1.6.0 and PyJWT 2.13.0 with cryptography 50.0.0.
+The provider requires Python 3.11 or newer and packages its `py.typed` marker. For retained management ingress it selects Core `d77bb45cd9800d9b98b33e0de353ebc8733a3a9f` from the archive’s `control-plane-kit-core` subdirectory and SDK `[fastapi]` at `1f941924b787ef6783f76b4ed6639717bd3b8097`. Both resolve the same Core URL. The SDK extra uses FastAPI 0.141.1, Starlette 1.6.0 and PyJWT 2.13.0 with cryptography 50.0.0.
 
 Historical Secrets #77 adopts accepted Core `fec0816281aeb83ede98616adcc4f96dfe5777a8`
 and actual SDK #73 merge `cd4722fbfb942e7c2467a39b3cd0e32ded4a90ac`.
